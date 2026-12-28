@@ -9,7 +9,7 @@
     "lint": "biome ci --error-on-warnings"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@raviqqe/biome-config": "^2.0.29",
     "@raviqqe/tsconfig": "^3.0.5",
     "typescript": "^7.1.2"
